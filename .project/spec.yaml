@@ -23,18 +23,18 @@ layout:
 environment:
   base:
     registry: nvcr.io
-    image: nvidia/pytorch:23.12-py3
+    image: nvidia/pytorch:25.09-py3
     build_timestamp: "20231011102429"
     name: PyTorch Basic
     supported_architectures:
     - arm64
     - amd64
-    cuda_version: 11.7.0
-    description: A Base with CUDA 11.7 and Pytorch 1.13
+    cuda_version: "13.0"
+    description: The NGC PyTorch 2.9 base with CUDA 13.0
     entrypoint_script: ""
     labels:
-    - cuda11.7
-    - pytorch1.13
+    - cuda13.0
+    - pytorch2.9
     apps:
     - name: jupyterlab
       type: jupyterlab
@@ -77,10 +77,10 @@ environment:
     programming_languages:
     - python3
     icon_url: ""
-    image_version: 1.0.13
+    image_version: "25.09"
     os: linux
     os_distro: ubuntu
-    os_distro_release: "20.04"
+    os_distro_release: "24.04"
     schema_version: v2
     user_info:
       uid: ""
